@@ -4,7 +4,7 @@
 정적 페이지 1장(`index.html`)과 상품 데이터(`data/items.json`)로 동작하며, 외부 라이브러리 없이 GitHub Pages에서 무료로 열립니다.
 
 - 공개 주소: https://mangrove2079.github.io/sports-allinone/
-- 문의: ojykk00@gmail.com
+- 문의: khslab0508@gmail.com
 
 ## 파일 구성
 
