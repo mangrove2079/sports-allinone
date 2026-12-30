@@ -12,6 +12,18 @@ window.__SHOP_ITEMS__ = {
       "short": "전체"
     },
     {
+      "id": "diet",
+      "label": "🥗 다이어트·건강식",
+      "short": "다이어트·건강식",
+      "tint": "lime"
+    },
+    {
+      "id": "fitness",
+      "label": "🏋️ 실내·홈트",
+      "short": "실내·홈트",
+      "tint": "sky"
+    },
+    {
       "id": "ski",
       "label": "❄️ 스키·방한",
       "short": "스키·방한",
@@ -22,6 +34,12 @@ window.__SHOP_ITEMS__ = {
       "label": "⛳ 파크골프",
       "short": "파크골프",
       "tint": "green"
+    },
+    {
+      "id": "running",
+      "label": "🏃 러닝",
+      "short": "러닝",
+      "tint": "coral"
     },
     {
       "id": "safety",
@@ -37,6 +55,102 @@ window.__SHOP_ITEMS__ = {
     }
   ],
   "items": [
+    {
+      "id": "diet-salad",
+      "category": "diet",
+      "slot": "다이어트 샐러드·포케 팩",
+      "icon": "salad",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "diet-chicken",
+      "category": "diet",
+      "slot": "부드러운 닭가슴살·소시지",
+      "icon": "chicken",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": "맛있닭 소스 통 닭가슴살 혼합, 100g, 50개",
+      "price": "67,000원",
+      "image": null,
+      "url": "https://link.coupang.com/a/jUKTmeMjqS",
+      "note": "로켓프레시 · 100g당 1,340원 · 12/31 기준가"
+    },
+    {
+      "id": "diet-protein",
+      "category": "diet",
+      "slot": "프로틴·단백질 쉐이크",
+      "icon": "shaker",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "diet-snack",
+      "category": "diet",
+      "slot": "제로 음료·그래놀라·간식",
+      "icon": "snack",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "fit-mat",
+      "category": "fitness",
+      "slot": "두꺼운 논슬립 요가매트",
+      "icon": "mat",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "fit-dumbbell",
+      "category": "fitness",
+      "slot": "조절식 덤벨·케틀벨",
+      "icon": "dumbbell",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "fit-roller",
+      "category": "fitness",
+      "slot": "마사지 폼롤러",
+      "icon": "roller",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "fit-band",
+      "category": "fitness",
+      "slot": "근력 저항 밴드·푸쉬업바",
+      "icon": "band",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
     {
       "id": "ski-gloves",
       "category": "ski",
@@ -126,6 +240,54 @@ window.__SHOP_ITEMS__ = {
       "category": "parkgolf",
       "slot": "방수 스코어카드·장갑",
       "icon": "scorecard",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "run-shoes",
+      "category": "running",
+      "slot": "쿠션 러닝화",
+      "icon": "runshoe",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "run-belt",
+      "category": "running",
+      "slot": "러닝 허리벨트·암밴드",
+      "icon": "belt",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "run-socks",
+      "category": "running",
+      "slot": "스포츠 기능성 러닝양말",
+      "icon": "socks",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "run-cap",
+      "category": "running",
+      "slot": "러닝 모자·땀밴드",
+      "icon": "cap",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": null,
       "price": null,
