@@ -1,0 +1,222 @@
+{
+  "updatedAt": "2026-12-31",
+  "notice": "가격·제휴 링크는 순차적으로 연결됩니다",
+  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "categories": [
+    { "id": "all", "label": "전체", "short": "전체" },
+    { "id": "ski", "label": "❄️ 스키·방한", "short": "스키·방한", "tint": "ice" },
+    { "id": "parkgolf", "label": "⛳ 파크골프", "short": "파크골프", "tint": "green" },
+    { "id": "safety", "label": "🛟 안전·보호대", "short": "안전·보호대", "tint": "sand" },
+    { "id": "diving", "label": "🌊 다이빙·수상", "short": "다이빙·수상", "tint": "aqua" }
+  ],
+  "items": [
+    {
+      "id": "ski-gloves",
+      "category": "ski",
+      "slot": "방수 스키장갑",
+      "icon": "gloves",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "ski-goggles",
+      "category": "ski",
+      "slot": "김서림 방지 고글",
+      "icon": "goggles",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "ski-warmer",
+      "category": "ski",
+      "slot": "충전식 발열 깔창·손난로",
+      "icon": "warmer",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "ski-neck",
+      "category": "ski",
+      "slot": "넥워머·방한 바라클라바",
+      "icon": "balaclava",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "pg-club",
+      "category": "parkgolf",
+      "slot": "입문용 파크골프 채",
+      "icon": "club",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "pg-ball",
+      "category": "parkgolf",
+      "slot": "공인 파크골프 볼",
+      "icon": "ball",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "pg-case",
+      "category": "parkgolf",
+      "slot": "하드케이스·파우치",
+      "icon": "case",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "pg-scorecard",
+      "category": "parkgolf",
+      "slot": "방수 스코어카드·장갑",
+      "icon": "scorecard",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "sf-brace",
+      "category": "safety",
+      "slot": "스포츠 무릎·손목 보호대",
+      "icon": "brace",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "sf-kit",
+      "category": "safety",
+      "slot": "가정용·차량용 구급함",
+      "icon": "kit",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "sf-icepack",
+      "category": "safety",
+      "slot": "아이스팩·테이핑",
+      "icon": "icepack",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "sf-whistle",
+      "category": "safety",
+      "slot": "비상 호루라기·랜턴",
+      "icon": "whistle",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "dv-drybag",
+      "category": "diving",
+      "slot": "방수 드라이백",
+      "icon": "drybag",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": "여름 시즌 오픈 예정"
+    },
+    {
+      "id": "dv-neo",
+      "category": "diving",
+      "slot": "네오프렌 장갑·부츠",
+      "icon": "boot",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "dv-snorkel",
+      "category": "diving",
+      "slot": "수경·스노클 세트",
+      "icon": "snorkel",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    },
+    {
+      "id": "dv-shoes",
+      "category": "diving",
+      "slot": "아쿠아슈즈",
+      "icon": "aquashoe",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": null,
+      "price": null,
+      "image": null,
+      "url": null,
+      "note": null
+    }
+  ],
+  "platforms": [
+    {
+      "id": "naver",
+      "mark": "N",
+      "name": "네이버 쇼핑커넥트 추천",
+      "status": "오픈 예정",
+      "desc": "네이버 쇼핑 추천 상품을 곧 이곳에 모아 보여드려요"
+    },
+    {
+      "id": "oliveyoung",
+      "mark": "OY",
+      "name": "올리브영 스포츠·케어 픽",
+      "status": "오픈 예정",
+      "desc": "운동 후 케어·스포츠 아이템을 곧 만나보세요"
+    }
+  ]
+}
