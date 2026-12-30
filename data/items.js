@@ -43,11 +43,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "방수 스키장갑",
       "icon": "gloves",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "스노우캘리 남여공용 터치 분실방지 스키 장갑",
+      "price": "12,800원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jUJMBlNi9c",
+      "note": "로켓배송 · 12/31 기준가"
     },
     {
       "id": "ski-goggles",
