@@ -385,11 +385,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "방수 드라이백",
       "icon": "drybag",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "밸류엠 대용량 다용도 물놀이 방수가방 드라이백 10L",
+      "price": "9,900원",
       "image": null,
-      "url": null,
-      "note": "여름 시즌 오픈 예정"
+      "url": "https://link.coupang.com/a/jVhcXskFGu",
+      "note": "로켓배송 · 12/31 기준가"
     },
     {
       "id": "dv-neo",
