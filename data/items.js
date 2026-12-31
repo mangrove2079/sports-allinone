@@ -217,11 +217,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "넥워머·방한 바라클라바",
       "icon": "balaclava",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 넥워머",
+      "price": "15,900원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVgUvX9e1s",
+      "note": "로켓배송 · 베스트 2위 · 12/31 기준가"
     },
     {
       "id": "pg-club",
