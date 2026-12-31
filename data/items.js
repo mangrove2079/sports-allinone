@@ -97,11 +97,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "제로 음료·그래놀라·간식",
       "icon": "snack",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "포스트 크랜베리 아몬드 그래놀라, 500g, 2개",
+      "price": "10,350원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVfZWNgNKS",
+      "note": "로켓배송 · 12/31 기준가"
     },
     {
       "id": "fit-mat",
