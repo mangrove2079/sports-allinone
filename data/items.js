@@ -145,11 +145,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "근력 저항 밴드·푸쉬업바",
       "icon": "band",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "코멧 스포츠 라텍스 루프밴드 5종 세트",
+      "price": "6,690원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVgt0unIfQ",
+      "note": "로켓배송 · 리뷰 19,615개 · 12/31 기준가"
     },
     {
       "id": "ski-gloves",
