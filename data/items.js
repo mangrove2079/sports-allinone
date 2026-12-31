@@ -241,11 +241,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "공인 파크골프 볼",
       "icon": "ball",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "1+1 IMP 국산 4피스 파크골프공 협회 공인구 (노랑+빨강, 2개입)",
+      "price": "50,000원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVg4tfqlfU",
+      "note": "로켓배송 · 리뷰 872개 · 12/31 기준가"
     },
     {
       "id": "pg-case",
