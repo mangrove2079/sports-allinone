@@ -310,7 +310,7 @@ window.__SHOP_ITEMS__ = {
     {
       "id": "sf-brace",
       "category": "safety",
-      "slot": "스포츠 무릎·종아리 보호대",
+      "slot": "스포츠 종아리 보호대",
       "icon": "brace",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "잠스트 카프 슬리브 종아리 보호대 2p 세트",
@@ -318,6 +318,18 @@ window.__SHOP_ITEMS__ = {
       "image": null,
       "url": "https://link.coupang.com/a/jVgn29G59g",
       "note": "로켓배송 · 리뷰 3,515개 · 12/31 기준가"
+    },
+    {
+      "id": "sf-knee",
+      "category": "safety",
+      "slot": "의료용 무릎 보호대",
+      "icon": "brace",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": "서포트온 의료용 슬개건 슬개골 무릎보호대 2p",
+      "price": "9,900원",
+      "image": null,
+      "url": "https://link.coupang.com/a/jVgprKbimG",
+      "note": "로켓배송 · 12/31 기준가"
     },
     {
       "id": "sf-kit",
