@@ -265,11 +265,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "방수 스코어카드·장갑",
       "icon": "scorecard",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "부쿠로혼마 히트코어 논슬립 파크골프 방한장갑 양손 세트, 블랙",
+      "price": "13,500원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVg6eW6v3Q",
+      "note": "로켓배송 · 12/31 기준가"
     },
     {
       "id": "run-shoes",
