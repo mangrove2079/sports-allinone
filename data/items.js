@@ -310,14 +310,14 @@ window.__SHOP_ITEMS__ = {
     {
       "id": "sf-brace",
       "category": "safety",
-      "slot": "스포츠 무릎·손목 보호대",
+      "slot": "스포츠 무릎·종아리 보호대",
       "icon": "brace",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "잠스트 카프 슬리브 종아리 보호대 2p 세트",
+      "price": "25,830원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVgn29G59g",
+      "note": "로켓배송 · 리뷰 3,515개 · 12/31 기준가"
     },
     {
       "id": "sf-kit",
