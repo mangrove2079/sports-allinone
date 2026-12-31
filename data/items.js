@@ -217,11 +217,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "입문용 파크골프 채",
       "icon": "club",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "국산 파크골프채 프라임3스타 초경량 카본샤프트 10종 풀세트",
+      "price": "339,000원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVgk6laxc4",
+      "note": "로켓배송 · 리뷰 6,088개 · 12/31 기준가"
     },
     {
       "id": "pg-ball",
