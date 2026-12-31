@@ -63,7 +63,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "다향 촉촉 닭가슴살, 600g, 1개입, 2개",
       "price": "21,320원",
-      "image": null,
+      "image": "assets/products/diet-salad.webp",
       "url": "https://link.coupang.com/a/jVfJiyZVm0",
       "note": "로켓배송 · 100g당 1,777원 · 12/31 기준가"
     },
@@ -75,7 +75,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "맛있닭 소스 통 닭가슴살 혼합, 100g, 50개",
       "price": "67,000원",
-      "image": null,
+      "image": "assets/products/diet-chicken.webp",
       "url": "https://link.coupang.com/a/jUKTmeMjqS",
       "note": "로켓프레시 · 100g당 1,340원 · 12/31 기준가"
     },
@@ -87,7 +87,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "더단백 드링크 초코, 250ml, 18개",
       "price": "24,550원",
-      "image": null,
+      "image": "assets/products/diet-protein.webp",
       "url": "https://link.coupang.com/a/jVfORfNEAe",
       "note": "로켓배송 · 베스트 1위 · 12/31 기준가"
     },
@@ -99,7 +99,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "포스트 크랜베리 아몬드 그래놀라, 500g, 2개",
       "price": "10,350원",
-      "image": null,
+      "image": "assets/products/diet-snack.webp",
       "url": "https://link.coupang.com/a/jVfZWNgNKS",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -111,7 +111,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "순수한집 곤약쫀드기 현미맛",
       "price": "7,900원",
-      "image": null,
+      "image": "assets/products/diet-konjac.webp",
       "url": "https://link.coupang.com/a/jVgKq7adz2",
       "note": "로켓배송 · 리뷰 17,390개 · 12/31 기준가"
     },
@@ -123,7 +123,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "코멧 스포츠 NBR 요가매트 20mm",
       "price": "14,490원",
-      "image": null,
+      "image": "assets/products/fit-mat.webp",
       "url": "https://link.coupang.com/a/jVfMDSNuKq",
       "note": "로켓배송 · 81일 바닥가 · 12/31 기준가"
     },
@@ -135,7 +135,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "아리프 네오프렌 선인장 아령, 1kg, 2개",
       "price": "7,300원",
-      "image": null,
+      "image": "assets/products/fit-dumbbell.webp",
       "url": "https://link.coupang.com/a/jVfSfxTaHA",
       "note": "로켓배송 · 리뷰 10,506개 · 12/31 기준가"
     },
@@ -147,7 +147,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "코멧 스포츠 3D 입체 EVA 마사지 폼롤러",
       "price": "8,990원",
-      "image": null,
+      "image": "assets/products/fit-roller.webp",
       "url": "https://link.coupang.com/a/jVfUqIVPBQ",
       "note": "로켓배송 · 12/31 기준가(옵션별 상이)"
     },
@@ -159,7 +159,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "코멧 스포츠 라텍스 루프밴드 5종 세트",
       "price": "6,690원",
-      "image": null,
+      "image": "assets/products/fit-band.webp",
       "url": "https://link.coupang.com/a/jVgt0unIfQ",
       "note": "로켓배송 · 리뷰 19,615개 · 12/31 기준가"
     },
@@ -171,7 +171,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "스노우캘리 남여공용 터치 분실방지 스키 장갑",
       "price": "12,800원",
-      "image": null,
+      "image": "assets/products/ski-gloves.webp",
       "url": "https://link.coupang.com/a/jUJMBlNi9c",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -183,7 +183,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "LOUD G7 스노우 스키 보드용 고글 고급형 블랙",
       "price": "12,900원",
-      "image": null,
+      "image": "assets/products/ski-goggles.webp",
       "url": "https://link.coupang.com/a/jVfXcvuedg",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -195,7 +195,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "해피데이 따뜻해 포켓용 핫팩 100g, 40개",
       "price": "14,630원",
-      "image": null,
+      "image": "assets/products/ski-warmer.webp",
       "url": "https://link.coupang.com/a/jVf8j7gqyq",
       "note": "로켓배송 · 베스트 1위 · 12/31 기준가"
     },
@@ -207,7 +207,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "누아트 LED 충전식 손난로 양면발열 보조배터리 5000mAh C타입",
       "price": "11,000원",
-      "image": null,
+      "image": "assets/products/ski-handwarmer.webp",
       "url": "https://link.coupang.com/a/jVgaBQ5bky",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -219,7 +219,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "레오렉스 1+1 겨울 라이딩 스키 방한 마스크 기모 바라클라바 넥워머",
       "price": "15,900원",
-      "image": null,
+      "image": "assets/products/ski-neck.webp",
       "url": "https://link.coupang.com/a/jVgUvX9e1s",
       "note": "로켓배송 · 베스트 2위 · 12/31 기준가"
     },
@@ -231,7 +231,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "국산 파크골프채 프라임3스타 초경량 카본샤프트 10종 풀세트",
       "price": "339,000원",
-      "image": null,
+      "image": "assets/products/pg-club.webp",
       "url": "https://link.coupang.com/a/jVgk6laxc4",
       "note": "로켓배송 · 리뷰 6,088개 · 12/31 기준가"
     },
@@ -243,7 +243,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "1+1 IMP 국산 4피스 파크골프공 협회 공인구 (노랑+빨강, 2개입)",
       "price": "50,000원",
-      "image": null,
+      "image": "assets/products/pg-ball.webp",
       "url": "https://link.coupang.com/a/jVg4tfqlfU",
       "note": "로켓배송 · 리뷰 872개 · 12/31 기준가"
     },
@@ -255,7 +255,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "YASINDAYA 파크골프 멀티파우치 공 홀더 허리 힙색, 레드",
       "price": "25,970원",
-      "image": null,
+      "image": "assets/products/pg-case.webp",
       "url": "https://link.coupang.com/a/jUJVLrFmeG",
       "note": "로켓배송 · 12/31 기준 역대최저가"
     },
@@ -267,7 +267,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "부쿠로혼마 히트코어 논슬립 파크골프 방한장갑 양손 세트, 블랙",
       "price": "13,500원",
-      "image": null,
+      "image": "assets/products/pg-scorecard.webp",
       "url": "https://link.coupang.com/a/jVg6eW6v3Q",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -327,7 +327,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "잠스트 카프 슬리브 종아리 보호대 2p 세트",
       "price": "25,830원",
-      "image": null,
+      "image": "assets/products/sf-brace.webp",
       "url": "https://link.coupang.com/a/jVgn29G59g",
       "note": "로켓배송 · 리뷰 3,515개 · 12/31 기준가"
     },
@@ -339,7 +339,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "서포트온 의료용 슬개건 슬개골 무릎보호대 2p",
       "price": "9,900원",
-      "image": null,
+      "image": "assets/products/sf-knee.webp",
       "url": "https://link.coupang.com/a/jVgprKbimG",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -351,7 +351,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "마켓플랜 구급 상자 케이스",
       "price": "13,200원대~",
-      "image": null,
+      "image": "assets/products/sf-kit.webp",
       "url": "https://link.coupang.com/a/jVgXfrdszs",
       "note": "로켓배송 · 리뷰 2,829개 · 2개 26,410원"
     },
@@ -363,7 +363,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "나사라 키네시올로지 오리지날 스포츠 테이프 2p, 1세트",
       "price": "8,000원",
-      "image": null,
+      "image": "assets/products/sf-icepack.webp",
       "url": "https://link.coupang.com/a/jVgCrhwVgW",
       "note": "로켓배송 · 리뷰 15,193개 · 12/31 기준가"
     },
@@ -375,7 +375,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "트레벨로 LED 스포츠 암밴드 라이트 (야간 안전등)",
       "price": "11,450원대~",
-      "image": null,
+      "image": "assets/products/sf-whistle.webp",
       "url": "https://link.coupang.com/a/jVha2vPB00",
       "note": "로켓배송 · 리뷰 937개 · 12/31 기준가"
     },
@@ -387,7 +387,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "밸류엠 대용량 다용도 물놀이 방수가방 드라이백 10L",
       "price": "9,900원",
-      "image": null,
+      "image": "assets/products/dv-drybag.webp",
       "url": "https://link.coupang.com/a/jVhcXskFGu",
       "note": "로켓배송 · 12/31 기준가"
     },
@@ -411,7 +411,7 @@ window.__SHOP_ITEMS__ = {
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
       "title": "다이비프로 다이나믹 오션 풀페이스 스노쿨링 마스크",
       "price": "54,900원",
-      "image": null,
+      "image": "assets/products/dv-snorkel.webp",
       "url": "https://link.coupang.com/a/jVgGyHooUe",
       "note": "로켓배송 · 12/31 기준가"
     },
