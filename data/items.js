@@ -104,6 +104,18 @@ window.__SHOP_ITEMS__ = {
       "note": "로켓배송 · 12/31 기준가"
     },
     {
+      "id": "diet-konjac",
+      "category": "diet",
+      "slot": "저칼로리 다이어트 간식",
+      "icon": "snack",
+      "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
+      "title": "순수한집 곤약쫀드기 현미맛",
+      "price": "7,900원",
+      "image": null,
+      "url": "https://link.coupang.com/a/jVgKq7adz2",
+      "note": "로켓배송 · 리뷰 17,390개 · 12/31 기준가"
+    },
+    {
       "id": "fit-mat",
       "category": "fitness",
       "slot": "두꺼운 논슬립 요가매트",
