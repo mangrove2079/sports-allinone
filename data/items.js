@@ -397,11 +397,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "수경·스노클 세트",
       "icon": "snorkel",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "다이비프로 다이나믹 오션 풀페이스 스노쿨링 마스크",
+      "price": "54,900원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVgGyHooUe",
+      "note": "로켓배송 · 12/31 기준가"
     },
     {
       "id": "dv-shoes",
