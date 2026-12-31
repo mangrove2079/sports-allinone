@@ -349,11 +349,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "아이스팩·테이핑",
       "icon": "icepack",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "나사라 키네시올로지 오리지날 스포츠 테이프 2p, 1세트",
+      "price": "8,000원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVgCrhwVgW",
+      "note": "로켓배송 · 리뷰 15,193개 · 12/31 기준가"
     },
     {
       "id": "sf-whistle",
