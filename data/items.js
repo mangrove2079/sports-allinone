@@ -58,14 +58,14 @@ window.__SHOP_ITEMS__ = {
     {
       "id": "diet-salad",
       "category": "diet",
-      "slot": "다이어트 샐러드·포케 팩",
+      "slot": "촉촉 닭가슴살 소량 팩",
       "icon": "salad",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "다향 촉촉 닭가슴살, 600g, 1개입, 2개",
+      "price": "21,320원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVfJiyZVm0",
+      "note": "로켓배송 · 100g당 1,777원 · 12/31 기준가"
     },
     {
       "id": "diet-chicken",
@@ -85,11 +85,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "프로틴·단백질 쉐이크",
       "icon": "shaker",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "더단백 드링크 초코, 250ml, 18개",
+      "price": "24,550원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVfORfNEAe",
+      "note": "로켓배송 · 베스트 1위 · 12/31 기준가"
     },
     {
       "id": "diet-snack",
@@ -109,11 +109,11 @@ window.__SHOP_ITEMS__ = {
       "slot": "두꺼운 논슬립 요가매트",
       "icon": "mat",
       "placeholder": "상품명·가격·쿠팡 파트너스 링크 입력 예정",
-      "title": null,
-      "price": null,
+      "title": "코멧 스포츠 NBR 요가매트 20mm",
+      "price": "14,490원",
       "image": null,
-      "url": null,
-      "note": null
+      "url": "https://link.coupang.com/a/jVfMDSNuKq",
+      "note": "로켓배송 · 81일 바닥가 · 12/31 기준가"
     },
     {
       "id": "fit-dumbbell",
